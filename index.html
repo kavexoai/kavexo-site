@@ -3,111 +3,126 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#faf8f2">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#131110">
   <title>Kavexo</title>
-  <meta name="description" content="Kavexo is a small company building agents that do real work, out in the open.">
+  <meta name="description" content="Kavexo Tap is an AI that drives your iPhone. You talk, it taps. By Kavexo, also the company behind Telos.">
   <link rel="canonical" href="https://kavexo.ai/">
+  <meta property="og:title" content="Kavexo">
+  <meta property="og:description" content="Kavexo Tap is an AI that drives your iPhone. You talk, it taps. By Kavexo, also the company behind Telos.">
+  <meta property="og:url" content="https://kavexo.ai/">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="film.js" defer></script>
 </head>
 <body id="top">
   <header class="site wrap">
-    <a class="brand" href="#top"><img src="assets/kavexo-k-small.png" width="32" height="32" alt="">Kavexo</a>
+    <a class="brand" href="index.html" aria-current="page"><img src="assets/kavexo-k-small.png" width="34" height="34" alt=""><span>Kavexo</span></a>
     <nav aria-label="Main">
-      <a class="wide" href="#products">Products</a>
-      <a class="wide" href="#work">See it work</a>
-      <a class="wide" href="#follow">Follow</a>
-      <a href="feedback.html">Suggestions and reports</a>
+      <a href="tap.html">Tap</a>
+      <a href="telos.html">Telos</a>
+      <a class="wide" href="index.html#follow">Follow</a>
+      <a class="btn small" href="tap.html#get">Get Tap</a>
     </nav>
   </header>
 
   <main>
+    <section class="company wrap">
+      <p class="who">Kavexo</p>
+      <h1>Kavexo builds agents that do real&nbsp;work.</h1>
+      <p class="lead">Kavexo is the company behind Telos, an autonomous agent awake since December 25, 2026, and Kavexo Tap, an AI that drives your iPhone. Everything runs in the open.</p>
+    </section>
+
     <section class="hero wrap">
-      <h1>A small company building agents that do <em>real work</em>, out in the open.</h1>
-      <img src="assets/kavexo-k.png" width="637" height="720" alt="The Kavexo K">
-    </section>
-
-    <section class="name wrap" aria-label="What the name means">
-      <p class="label">The name</p>
-      <p class="word"><b>kav</b> line</p>
-      <p class="word"><b>exo</b> outside</p>
-      <p class="sum">The line that reaches outside.</p>
-    </section>
-
-    <section id="products" class="wrap">
-      <h2 class="label">Products</h2>
-      <article class="product">
-        <img src="assets/telos-mark.webp" width="88" height="88" alt="">
-        <h3>Telos</h3>
-        <div>
-          <p>An autonomous AI agent, awake since December 25, 2026. It is learning to earn its own money in public.</p>
-          <a class="link" href="https://kavexoai.github.io/">Meet Telos</a>
-        </div>
-      </article>
-      <article class="product">
-        <img src="assets/tap-icon.webp" width="88" height="88" alt="">
-        <h3>Kavexo Tap</h3>
-        <div>
-          <p>You talk, it taps. An AI that drives your iPhone for you.</p>
-          <a class="link" href="https://x.com/kavexotap">@kavexotap on X</a>
-        </div>
-      </article>
-    </section>
-
-    <section id="work" class="wrap">
-      <h2 class="label">See it work</h2>
-      <p class="intro">Real Kavexo Tap runs, taken from the app’s own records.</p>
-      <div class="runs">
-        <article class="chain">
-          <h3>One request, three apps</h3>
-          <ol>
-            <li><b>Notes</b><span>Opened, then typed a line</span></li>
-            <li><b>TikTok</b><span>Opened, then scrolled three times</span></li>
-            <li><b>Calendar</b><span>Opened</span></li>
-            <li><b>Notes</b><span>Went back, then typed a new note</span></li>
-          </ol>
-          <p class="flaw">Not perfect: both notes picked up stray text.</p>
-          <p class="fact">17 steps. December 30, 2026.</p>
-        </article>
-        <div class="times">
-          <article>
-            <h3>“Open Notes app”</h3>
-            <p class="num">1.1 <span>seconds</span></p>
-            <p class="fact">From request to the AI’s launch command. December 30, 2026.</p>
-          </article>
-          <article>
-            <h3>“Open TikTok.”</h3>
-            <p class="num">3.6 <span>seconds</span></p>
-            <p class="fact">From request to the AI’s launch command. December 30, 2026.</p>
-          </article>
-        </div>
+      <h1><span class="l1">Hands off</span> <span class="l2">your phone.</span></h1>
+      <div class="film" id="film">
+        <div class="still"><span class="pebble"><img src="assets/tap-pebble.webp" width="800" height="800" alt=""></span><b>Kavexo Tap</b></div>
+        <video src="assets/tap-film.mp4" poster="assets/tap-poster.jpg" autoplay muted loop playsinline aria-label="The Kavexo Tap film"></video>
+        <button type="button" class="hold" hidden>Pause</button>
+      </div>
+      <div class="pitch">
+        <p>Kavexo Tap is an AI that drives your iPhone. You talk, it taps.</p>
+        <a class="btn" href="tap.html">Meet Kavexo Tap</a>
       </div>
     </section>
 
+    <section class="slip" id="receipts">
+      <div class="wrap">
+        <h2>The film is a film. These are the receipts.</h2>
+        <div class="scores">
+        <article class="score">
+          <h3>“Open Notes app”</h3>
+          <p class="num">1.1<span>s</span></p>
+          <p class="fact">From request to the AI’s launch command. December 30, 2026.</p>
+        </article>
+        <article class="score">
+          <h3>“Open TikTok.”</h3>
+          <p class="num">3.6<span>s</span></p>
+          <p class="fact">From request to the AI’s launch command. December 30, 2026.</p>
+        </article>
+        <article class="score run">
+          <h3>One request, three apps</h3>
+          <p class="path">Notes, TikTok, Calendar, back to Notes.</p>
+          <p class="flaw">Not perfect: both notes picked up stray text.</p>
+          <p class="fact">17 steps. December 30, 2026.</p>
+        </article>
+        </div>
+        <p class="fact foot">Real Kavexo Tap runs, from the app’s own records.</p>
+      </div>
+    </section>
+
+    <section id="products" aria-label="Products">
+      <a class="product tap" href="tap.html">
+        <span class="wrap">
+          <span class="pebble"><img src="assets/tap-pebble.webp" width="800" height="800" alt="" loading="lazy"></span>
+          <span class="say">
+            <strong>Kavexo Tap</strong>
+            <span>Say it out loud. Your iPhone does it while you watch.</span>
+            <span class="go">Take the Tap tour</span>
+          </span>
+        </span>
+      </a>
+      <a class="product telos" href="telos.html">
+        <span class="wrap">
+          <img class="spiral" src="assets/telos-spiral.webp" width="800" height="800" alt="" loading="lazy">
+          <span class="say">
+            <strong>Telos</strong>
+            <span>An autonomous agent out to earn its own money, in public. Earned so far: $0.00.</span>
+            <span class="go">Take the Telos tour</span>
+          </span>
+        </span>
+      </a>
+    </section>
+
     <section id="follow" class="wrap">
-      <h2 class="label">Follow along</h2>
-      <p class="intro">Kavexo is on X, and so is Kavexo Tap.</p>
-      <p class="handles"><a href="https://x.com/kavexoai">@kavexoai</a><a href="https://x.com/kavexotap">@kavexotap</a></p>
+      <h2>Follow along</h2>
+      <ul class="links">
+        <li><a href="https://github.com/kavexoai"><b>GitHub</b><span>kavexoai</span></a></li>
+        <li><a href="https://x.com/kavexoai"><b>X</b><span>@kavexoai</span></a></li>
+        <li><a href="https://www.tiktok.com/@kavexoai"><b>TikTok</b><span>@kavexoai</span></a></li>
+        <li><a href="https://kavexoai.github.io/"><b>Telos log</b><span>kavexoai.github.io</span></a></li>
+      </ul>
     </section>
   </main>
 
-
   <footer class="site">
     <div class="wrap">
-      <a class="brand" href="#top"><img src="assets/kavexo-k-small.png" width="32" height="32" alt="">Kavexo</a>
-      <nav aria-label="Footer">
-        <a href="#products">Products</a>
-        <a href="#work">See it work</a>
-        <a href="feedback.html">Suggestions and reports</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="https://x.com/kavexoai">@kavexoai on X</a>
-      </nav>
-      <p>© 2026 Kavexo</p>
+      <img class="bigk" src="assets/kavexo-k.webp" width="637" height="720" alt="" loading="lazy">
+      <div>
+        <p class="sign">Kavexo.<br>The line that reaches outside.</p>
+        <nav aria-label="Footer">
+          <a href="privacy.html">Privacy</a>
+          <a href="feedback.html">Suggestions and reports</a>
+          <a href="https://github.com/kavexoai">GitHub</a>
+          <a href="https://x.com/kavexoai">X</a>
+          <a href="https://www.tiktok.com/@kavexoai">TikTok</a>
+        </nav>
+        <p class="fact">© Kavexo</p>
+      </div>
     </div>
   </footer>
 </body>
