@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#faf8f2">
+  <title>Kavexo Tap privacy</title>
+  <meta name="description" content="What Kavexo Tap sends, where it goes, and what stays on your iPhone.">
+  <link rel="canonical" href="https://kavexo.ai/privacy">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header class="site wrap">
+    <a class="brand" href="index.html"><img src="assets/kavexo-k-small.png" width="32" height="32" alt="">Kavexo</a>
+    <nav aria-label="Main">
+      <a class="wide" href="index.html#products">Products</a>
+      <a class="wide" href="index.html#work">See it work</a>
+      <a class="wide" href="index.html#follow">Follow</a>
+      <a href="feedback.html">Suggestions and reports</a>
+    </nav>
+  </header>
+
+  <main class="doc">
+    <div class="wrap">
+      <header>
+        <h1>Kavexo Tap privacy</h1>
+        <p class="intro">Kavexo Tap lets an AI you choose see your screen and use your iPhone for you. This page says what is sent, where it goes and what stays on your phone.</p>
+        <p class="fact">Last updated December 31, 2026</p>
+      </header>
+
+      <section>
+        <h2>In short</h2>
+        <div>
+        <ul>
+          <li>During a session, the AI you picked gets pictures of your screen.</li>
+          <li>Your keys, sign-ins and pairing are kept in your iPhone’s Keychain.</li>
+          <li>Your history stays on your iPhone. If you use Muse, Kavexo also keeps a log of those sessions.</li>
+          <li>No analytics, no ads, and we don’t sell your data.</li>
+        </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>During a session</h2>
+        <div>
+        <p>You start a session by sharing your entire screen. The AI can then see whatever is on it, including notifications and every app that opens. Keep private things off the screen, or stop sharing first.</p>
+        <p>What is sent, and to whom, depends on the AI you pick:</p>
+        <dl>
+          <div>
+            <dt>Claude, ChatGPT, Gemini or Grok</dt>
+            <dd>Screen pictures and your request as text go straight to Anthropic, OpenAI, Google or xAI, using your own key. Your iPhone turns your voice into text itself, so the sound is not sent.</dd>
+          </div>
+          <div>
+            <dt>Skydive</dt>
+            <dd>Your live screen and your voice go to OpenAI, using your own ChatGPT account.</dd>
+          </div>
+          <div>
+            <dt>OpenRouter</dt>
+            <dd>Your voice and what is on your screen go to OpenRouter, using your own account. It passes them to the companies that run the models you chose.</dd>
+          </div>
+          <div>
+            <dt>Muse Direct, Muse Watch and Grok Watch</dt>
+            <dd>Screen pictures, the names of buttons on the screen and your words as text go to Kavexo, the company behind Muse, through the relay described below. With the two Watch choices, the AI that drives also gets the pictures and your words, as in the first entry, and the steps it plans go through the relay too. When Grok is the one watching, the relay can send pictures on to xAI.</dd>
+          </div>
+          <div>
+            <dt>Local</dt>
+            <dd>The AI runs on your iPhone. Your screen and voice are not sent anywhere.</dd>
+          </div>
+        </dl>
+        <p>Each company handles what it receives under its own terms. <strong>Take care with free Gemini keys:</strong> outside the EEA, the UK and Switzerland, Google may use what is sent through its free tier to improve its products, and people may review it. See <a href="https://ai.google.dev/gemini-api/terms">Google’s terms</a>.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>The Muse relay</h2>
+        <div>
+        <p class="key">Muse runs through Kavexo’s relay. While a task runs, the relay sees your screen and what you say, and Kavexo keeps a log of your private session.</p>
+        <p>The relay keeps the latest screen picture from each iPhone, the latest list of button names and the latest step or question from the AI. The log covers when phones connect, their name, model and iOS version, and what people say or type during these sessions. If you don’t want that, pick another AI.</p>
+        <p>To have your relay data deleted, message <a href="https://x.com/kavexoai">@kavexoai on X</a>. Kavexo deletes it by hand.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Keys, sign-ins and pairing</h2>
+        <div>
+        <p>These are stored in your iPhone’s Keychain. They are set to stay on this device and are not synced to iCloud.</p>
+        <p>An API key is sent only to the company it belongs to. The Muse pairing token is sent only to the relay. The pairing that lets the app tap and type is used on your iPhone itself.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>What stays on your iPhone</h2>
+        <div>
+        <ul>
+          <li><strong>Receipts.</strong> History keeps your last 200 sessions: what you asked, how it went and how long it took. You can delete any of them.</li>
+          <li><strong>Chores.</strong> Tasks you saved, in your own words.</li>
+          <li><strong>Technical records.</strong> Timings, errors, the start of your recent tasks and the steps the AI took, which can include words it typed. They help find out why a session failed.</li>
+        </ul>
+        <p>Receipts and Chores are left out of iPhone backups. Some technical records can be included in yours. We don’t receive any of this unless you share it with us.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>The local VPN</h2>
+        <div>
+        <p>iOS shows a VPN while Kavexo Tap connects to your iPhone’s controls. It is the app’s own channel to the phone it runs on. It has no server and does not carry your browsing. iOS allows one VPN at a time, so it can disconnect yours.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Downloads</h2>
+        <div>
+        <p>The app may fetch files it needs: Apple’s control files from GitHub or jsDelivr, speech recognition from Apple, voices from Hugging Face, and the Local AI from GitHub. Like any website, those services see your internet address. To approve the control files for your iPhone, Apple receives its hardware identifiers.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Removing your data</h2>
+        <div>
+        <p>You can delete receipts in History, and remove keys, sign-ins and the pairing in the app. Do that before you delete the app, because iOS can keep Keychain items after an app is gone. For anything an AI company received, ask that company. For Muse, message <a href="https://x.com/kavexoai">@kavexoai on X</a> and Kavexo deletes your relay data by hand.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Questions</h2>
+        <div>
+        <p>Write to <a href="https://x.com/kavexoai">@kavexoai on X</a>. If this page changes, the date at the top changes too.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+
+  <footer class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="assets/kavexo-k-small.png" width="32" height="32" alt="">Kavexo</a>
+      <nav aria-label="Footer">
+        <a href="index.html#products">Products</a>
+        <a href="index.html#work">See it work</a>
+        <a href="feedback.html">Suggestions and reports</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="https://x.com/kavexoai">@kavexoai on X</a>
+      </nav>
+      <p>© 2026 Kavexo</p>
+    </div>
+  </footer>
+</body>
+</html>
