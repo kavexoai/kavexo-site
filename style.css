@@ -98,6 +98,7 @@ header.site nav a[aria-current] { text-decoration: underline; text-decoration-co
 .flaw { font-weight: 650; margin-bottom: 14px; }
 .foot { margin-top: 20px; }
 .chain { padding: 26px 0; border-bottom: 3px dashed var(--bg); }
+.chain.only { border-top: 3px dashed var(--bg); }
 .chain ol { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin: 20px 0 26px; }
 .chain li b { display: block; font-size: clamp(24px, 3vw, 44px); font-weight: 850; font-stretch: 112%; letter-spacing: -.035em; line-height: 1.1; margin-bottom: 4px; }
 .chain .flaw { margin-bottom: 4px; }
